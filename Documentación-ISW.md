@@ -1,4 +1,4 @@
-## Tercer Milestone
+# Tercer Milestone
 
 [Link al archivo](https://docs.google.com/document/d/1ZxBMlGkUOWD7_F8A5R6ZfmielrzXwcnSJc9ytfArKaA/edit)
 
