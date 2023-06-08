@@ -2,7 +2,7 @@
 
 Utilizar algún programa como [postman](https://www.postman.com/) o la extensión de vs code [thunder client](https://www.thunderclient.com/) para generar las peticiones.
 
-## Creación médico
+## Creación usuario
 
 Hacer una petición `post` a la ruta `/user`
 
@@ -21,7 +21,7 @@ $ npx prisma studio
 
 <img width="687" alt="Captura de pantalla 2023-06-04 a la(s) 23 52 49" src="https://github.com/AbrMa/ISW/assets/8070765/b6b53901-3224-4344-aea0-72aa24b676d8">
 
-## Inicio de sesión como médico
+## Inicio de sesión
 
 Hacer una petición `post` con el usuario y la contraseña a la ruta `/signin`, en caso de ser ejecutado correctamente como respuesta se nos debe de regresar un json con el token
 
