@@ -25,7 +25,7 @@ $ npx prisma studio
 
 Hacer una petición `post` con el usuario y la contraseña a la ruta `/signin`, en caso de ser ejecutado correctamente como respuesta se nos debe de regresar un json con el token
 
-<img width="1036" alt="Captura de pantalla 2023-06-08 a la(s) 13 21 26" src="https://github.com/AbrMa/ISW/assets/8070765/ca74d2b5-c304-48b1-8318-7f5d14448e12">
+<img width="1036" alt="Captura de pantalla 2023-06-08 a la(s) 13 21 26" src="https://github.com/AbrMa/ISW/assets/8070765/ae27b0bf-dbfb-437e-9ab0-7d9ecce2b434">
 
 Si la contraseña o el usuario son incorrectos se deberá de regresar el siguiente error
 
