@@ -70,3 +70,37 @@ Se debe mandar una petición `DELETE` a la ruta `api/medicamento/<id_medicamento
 <img width="854" alt="deleteMedicamento" src="https://github.com/AbrMa/ISW/assets/8070765/70f1d810-4504-4a53-900c-e7a6bf7ac4a5">
 
 
+## Dietas
+
+Todas las rutas de dietas están protegidas y montadas en `/api` para poder acceder a ellas se debe de utilizar un token válido de alguno de los usuarios previamente registrados
+
+### Obtener todass las dietas de un paciente
+
+Se debe mandar una petición `GET` a la ruta `api/dieta/` con un token válido de la siguiente manera, en caso de que el usuario no tenga registrado ni una sola dieta el arreglo deberá regresar vacío
+
+<img width="1027" alt="getAllDietas" src="https://github.com/AbrMa/ISW/assets/8070765/b052cecd-bab0-4871-83b4-ffd43195db69">
+
+### Obtener una dieta de acuerdo a su id
+
+Se debe mandar una petición `GET` a la ruta `api/dieta/<id_dieta>` con un token válido de la siguiente manera, en caso de que esa dieta no exista o no este asociado al paciente debe de regresarnos un valor nulo 
+
+<img width="806" alt="getOneDieta" src="https://github.com/AbrMa/ISW/assets/8070765/6e940e02-5a7a-4e6e-bcd0-4954c5353e64">
+
+### Creación de una dieta
+
+Se debe mandar una petición `POST` a la ruta `api/dieta/` con un token válido de la siguiente manera, la petición deberá contener un json como se muestra en la siguiente imagen
+
+<img width="810" alt="createDieta" src="https://github.com/AbrMa/ISW/assets/8070765/3d6e776f-875d-4519-8405-200e7f4d4bc8">
+
+### Actualización de una dieta
+
+Se debe mandar una petición `PUT` a la ruta `api/dieta/<id_dieta>` con un token válido de la siguiente manera, de momento si la dieta no existe el servidor va a tronar, la petición deberá contener un json como se muestra en la siguiente imagen
+ 
+<img width="799" alt="updateDieta" src="https://github.com/AbrMa/ISW/assets/8070765/6f6c4ed4-2844-4f4e-adc0-d455fe27c5a2">
+
+### Borrar una dieta
+
+Se debe mandar una petición `DELETE` a la ruta `api/dieta/<id_dieta>` con un token válido de la siguiente manera, de momento si la dieta no existe el servidor va a tronar
+ 
+<img width="818" alt="deleteDieta" src="https://github.com/AbrMa/ISW/assets/8070765/0ad8e491-84d8-4f0b-9da8-c2ce1a77fa75">
+
