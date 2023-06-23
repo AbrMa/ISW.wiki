@@ -1,3 +1,5 @@
+En la siguiente wiki se describe de manera general el uso de la api, algunos de los cuerpos de los json mostrados están desactualizados, para mayor información ver el archivo de `api/src/router.ts`
+
 # Utilización API
 
 Utilizar algún programa como [postman](https://www.postman.com/) o la extensión de vs code [thunder client](https://www.thunderclient.com/) para generar las peticiones.
